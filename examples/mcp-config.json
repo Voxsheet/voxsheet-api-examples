@@ -1,0 +1,11 @@
+{
+  "_comment": "Replace YOUR_KEY with your sbk_ key. Add ?toolset=finance|dev|data|core to narrow tools.",
+  "mcpServers": {
+    "voxsheet": {
+      "url": "https://voxsheet.com/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_KEY"
+      }
+    }
+  }
+}
